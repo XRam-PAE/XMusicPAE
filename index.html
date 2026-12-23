@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XMusicPAE</title>
+<meta name="description" content="XMusicPAE – desktop music player. Download it for Windows.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css">
+</head><body>
+<main class="shell"><section class="card">
+  <div class="panel center">
+    <h1 class="script big"><span class="g">Welcome</span><br><span class="p" style="font-size:.6em;white-space:nowrap">To XMusicPAE!</span></h1>
+    <div class="swoosh"></div>
+    <p class="tagline">Your music, your style 🔥</p>
+    <div class="stack">
+      <a class="btn" id="dlWin" href="downloads/windows64-setup.exe"><i data-icon="windows"></i> Download for Windows</a>
+      <a class="btn ghost" href="#about">What is it XMusicPAE?</a>
+    </div>
+  </div>
+  <div class="photo" role="img" aria-label="Listener wearing XMusicPAE headphones"></div>
+</section></main>
+<section class="about" id="about">
+  <h2 class="script"><span class="g">What is it</span> <span class="p">XMusicPAE?</span></h2>
+  <div class="swoosh"></div>
+  <div class="about-body">
+    <!-- عدّل هذا النص كما تريد -->
+    <p><strong>XMusicPAE</strong> is a desktop music player.</p>
+    <h3>Features</h3>
+    <ul><li>Mini player with an animated background.</li><li>Multiple interface languages.</li><li>Windows installer.</li></ul>
+  </div>
+</section>
+<script src="js/common.js"></script>
+<script>
+// على GitHub Pages: زر التنزيل يفتح آخر إصدار في Releases لنفس المستودع
+(function () {
+  var h = location.hostname;
+  if (!h.endsWith('.github.io')) return;
+  var user = h.split('.')[0], repo = location.pathname.split('/')[1] || h;
+  document.getElementById('dlWin').href = 'https://github.com/' + user + '/' + repo + '/releases/latest';
+})();
+</script>
+</body></html>
